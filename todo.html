@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task Manager</title>
+<link rel="stylesheet" href="todo.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<h1>   <i class="fa-regular fa-clipboard"></i> To Do Flow</h1>
+</header>
+
+<!-- FORM -->
+<div class="task-form">
+
+<input type="text" id="taskInput" placeholder="Enter task...">
+
+<input type="date" id="taskDate">
+
+<select id="taskPriority">
+<option value="High">High</option>
+<option value="Medium">Medium</option>
+<option value="Low">Low</option>
+</select>
+
+<button id="addTask">Add Task</button>
+
+</div>
+<div class="controls">
+
+<div class="search-box">
+<i class="fa-solid fa-magnifying-glass"></i>
+<input type="text" id="searchTask" placeholder="Search tasks...">
+</div>
+
+<select id="filterTask">
+<option value="all">All</option>
+<option value="completed">Completed</option>
+<option value="pending">Pending</option>
+</select>
+
+</div>
+
+<h3 id="taskCount">Total Tasks: 0</h3>
+
+<!-- PROGRESS -->
+<div class="progress-wrapper">
+<div class="progress-text">Progress: 0%</div>
+<div class="progress-bar">
+<div class="progress" id="progress"></div>
+</div>
+</div>
+
+<div class="task-list" id="taskList"></div>
+<div class="toast" id="toast"></div>
+
+</div>
+
+<script src="todo.js"></script>
+
+</body>
+</html>
